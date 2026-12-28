@@ -1,0 +1,4 @@
+WallZero bench summary | tier=2 | swapchain=virtual | mode=clone | decode=WZV_BC1 | logical_cores=4
+End Private Working Set (QueryWorkingSet !Shared): 2.793 MB
+[ALL] n=60 | PrivateUsage MB: min=8.492 avg=8.575 max=8.582 | WorkingSet MB: min=0.277 avg=5.596 max=5.906 | CPU%: min=0.000 avg=0.109 max=0.393 | decode_ms avg=4.041 | frames=1406
+[STEADY t>=10] n=51 | PrivateUsage MB: min=8.496 avg=8.580 max=8.582 | WorkingSet MB: min=5.727 avg=5.832 max=5.906 | CPU%: min=0.000 avg=0.106 max=0.393 | decode_ms avg=3.798 | frames=1237

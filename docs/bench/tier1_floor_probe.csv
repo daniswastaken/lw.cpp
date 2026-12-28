@@ -1,0 +1,8 @@
+stage,private_mb,delta_private_mb,ws_mb,private_ws_mb,delta_private_ws_mb,mem_private_mb,mem_image_mb,mem_mapped_mb,module_count,note
+S0_START,1.355,1.355,5.535,0.965,0.965,0.566,21.535,4.316,22,process start
+F0_WIN32,1.473,0.117,6.113,1.059,0.094,0.555,24.023,4.316,25,main window + WorkerW + child HWNDs
+F1_D3D11,5.938,4.465,14.250,3.352,2.293,3.348,82.242,7.832,45,D3D11 device (VIDEO_SUPPORT) + factory + shaders
+F1A_SWAPCHAIN1,6.305,0.367,15.230,3.637,0.285,3.656,84.137,7.844,46,1st swapchain + clear + present
+F1B_SWAPCHAIN2,6.430,0.125,15.473,3.867,0.230,3.773,84.137,7.855,46,2nd swapchain + clear + present
+F2_DECODER,99.730,93.301,33.297,14.383,10.516,88.113,126.270,7.879,67,HW_DECODE (MF DXGI) + first frame presented
+F3_PLAYING_10S,100.016,0.285,33.879,14.730,0.348,88.289,126.270,7.879,67,after 10s playback

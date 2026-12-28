@@ -1,0 +1,225 @@
+
+=== Stage: S0_START process start===
+  PrivateUsage: 1.383 MB (delta +1.383 MB)
+  WorkingSet:   5.574 MB
+  PrivateWS:    1.004 MB (delta +1.004 MB)
+  VirtualQuery: MEM_PRIVATE=0.602 MB | MEM_IMAGE=21.535 MB | MEM_MAPPED=4.316 MB
+  Modules:      22
+  New modules:
+    + wallzero.exe                         size= 200.0 KB  privWS=    20 KB
+    + ntdll.dll                            size=2004.0 KB  privWS=    56 KB
+    + KERNEL32.DLL                         size= 760.0 KB  privWS=    24 KB
+    + KERNELBASE.dll                       size=2852.0 KB  privWS=    28 KB
+    + USER32.dll                           size=1668.0 KB  privWS=    24 KB
+    + win32u.dll                           size= 136.0 KB  privWS=     4 KB
+    + GDI32.dll                            size= 172.0 KB  privWS=    16 KB
+    + gdi32full.dll                        size=1068.0 KB  privWS=    32 KB
+    + msvcp_win.dll                        size= 628.0 KB  privWS=    24 KB
+    + ucrtbase.dll                         size=1024.0 KB  privWS=    16 KB
+    + ole32.dll                            size=1192.0 KB  privWS=    20 KB
+    + RPCRT4.dll                           size=1192.0 KB  privWS=    20 KB
+    + combase.dll                          size=3412.0 KB  privWS=    36 KB
+    + dwmapi.dll                           size= 188.0 KB  privWS=    16 KB
+    + msvcrt.dll                           size= 632.0 KB  privWS=    24 KB
+    + WTSAPI32.dll                         size=  80.0 KB  privWS=    12 KB
+    + d3d11.dll                            size=2448.0 KB  privWS=    28 KB
+    + dxgi.dll                             size= 976.0 KB  privWS=    28 KB
+    + IMM32.DLL                            size= 192.0 KB  privWS=    12 KB
+    + kernel.appcore.dll                   size=  72.0 KB  privWS=    12 KB
+    + bcryptPrimitives.dll                 size= 524.0 KB  privWS=     8 KB
+    + uxtheme.dll                          size= 632.0 KB  privWS=    20 KB
+  Top MEM_PRIVATE committed allocations:
+    #1  base=0x0000012d06250000  size=  408.0 KB  
+    #2  base=0x0000012d07be0000  size=   40.0 KB  
+    #3  base=0x00000023c4800000  size=   36.0 KB  
+    #4  base=0x00000023c4a00000  size=   28.0 KB  
+    #5  base=0x00000023c4c00000  size=   24.0 KB  
+    #6  base=0x00000023c4d00000  size=   20.0 KB  
+    #7  base=0x00000023c4b00000  size=   20.0 KB  
+    #8  base=0x0000012d06160000  size=    8.0 KB  
+    #9  base=0x0000012d07b40000  size=    8.0 KB  
+    #10  base=0x0000012d06350000  size=    8.0 KB  
+
+=== Stage: F0_WIN32 main window + WorkerW + child HWNDs===
+  PrivateUsage: 1.496 MB (delta +0.113 MB)
+  WorkingSet:   6.168 MB
+  PrivateWS:    1.082 MB (delta +0.078 MB)
+  VirtualQuery: MEM_PRIVATE=0.605 MB | MEM_IMAGE=24.023 MB | MEM_MAPPED=4.316 MB
+  Modules:      25
+  New modules:
+    + MSCTF.dll                            size=1108.0 KB  privWS=    24 KB
+    + OLEAUT32.dll                         size= 820.0 KB  privWS=    24 KB
+    + sechost.dll                          size= 620.0 KB  privWS=    20 KB
+  Top MEM_PRIVATE committed allocations:
+    #1  base=0x0000012d06250000  size=  408.0 KB  
+    #2  base=0x0000012d07be0000  size=   40.0 KB  
+    #3  base=0x00000023c4800000  size=   36.0 KB  
+    #4  base=0x00000023c4a00000  size=   28.0 KB  
+    #5  base=0x00000023c4c00000  size=   24.0 KB  
+    #6  base=0x00000023c4d00000  size=   20.0 KB  
+    #7  base=0x00000023c4b00000  size=   20.0 KB  
+    #8  base=0x0000012d06160000  size=    8.0 KB  
+    #9  base=0x0000012d07b40000  size=    8.0 KB  
+    #10  base=0x0000012d06350000  size=    8.0 KB  
+
+=== Stage: F1_D3D11 D3D11 device (no VIDEO_SUPPORT) + factory + shaders===
+  PrivateUsage: 5.828 MB (delta +4.332 MB)
+  WorkingSet:   14.285 MB
+  PrivateWS:    3.375 MB (delta +2.293 MB)
+  VirtualQuery: MEM_PRIVATE=3.246 MB | MEM_IMAGE=82.242 MB | MEM_MAPPED=7.832 MB
+  Modules:      45
+  New modules:
+    + aticfx64.dll                         size=1772.0 KB  privWS=    20 KB
+    + ADVAPI32.dll                         size= 688.0 KB  privWS=    28 KB
+    + WINMM.dll                            size= 156.0 KB  privWS=    16 KB
+    + VERSION.dll                          size=  40.0 KB  privWS=     8 KB
+    + atiuxp64.dll                         size= 228.0 KB  privWS=    12 KB
+    + atidxx64.dll                         size=31908.0 KB  privWS=   136 KB
+    + SETUPAPI.dll                         size=4552.0 KB  privWS=    20 KB
+    + cfgmgr32.dll                         size= 312.0 KB  privWS=    16 KB
+    + bcrypt.dll                           size= 156.0 KB  privWS=    12 KB
+    + SHELL32.dll                          size=7420.0 KB  privWS=    60 KB
+    + apphelp.dll                          size= 576.0 KB  privWS=    20 KB
+    + amdihk64.dll                         size= 212.0 KB  privWS=    16 KB
+    + SHLWAPI.dll                          size= 340.0 KB  privWS=    16 KB
+    + dxcore.dll                           size= 236.0 KB  privWS=    20 KB
+    + windows.storage.dll                  size=7744.0 KB  privWS=    52 KB
+    + Wldp.dll                             size= 176.0 KB  privWS=    12 KB
+    + SHCORE.dll                           size= 692.0 KB  privWS=    20 KB
+    + D3DSCache.dll                        size= 172.0 KB  privWS=    16 KB
+    + USERENV.dll                          size= 184.0 KB  privWS=    16 KB
+    + twinapi.appcore.dll                  size=2052.0 KB  privWS=    24 KB
+  Top MEM_PRIVATE committed allocations:
+    #1  base=0x0000012d07bf0000  size= 1020.0 KB  
+    #2  base=0x0000012d06250000  size=  808.0 KB  
+    #3  base=0x0000012d07dd0000  size=  724.0 KB  
+    #4  base=0x0000012d09dd0000  size=  108.0 KB  
+    #5  base=0x0000012d0c160000  size=   96.0 KB  
+    #6  base=0x0000012d07d30000  size=   60.0 KB  
+    #7  base=0x00000023c4800000  size=   52.0 KB  
+    #8  base=0x00000023c4a00000  size=   48.0 KB  
+    #9  base=0x0000012d07be0000  size=   40.0 KB  
+    #10  base=0x0000012d07db0000  size=   36.0 KB  
+
+=== Stage: F1A_SWAPCHAIN1 1st swapchain + clear + present===
+  PrivateUsage: 6.203 MB (delta +0.375 MB)
+  WorkingSet:   15.324 MB
+  PrivateWS:    3.668 MB (delta +0.293 MB)
+  VirtualQuery: MEM_PRIVATE=3.555 MB | MEM_IMAGE=84.137 MB | MEM_MAPPED=7.844 MB
+  Modules:      46
+  New modules:
+    + dcomp.dll                            size=1940.0 KB  privWS=    32 KB
+  Top MEM_PRIVATE committed allocations:
+    #1  base=0x0000012d07bf0000  size= 1020.0 KB  
+    #2  base=0x0000012d07dd0000  size=  872.0 KB  
+    #3  base=0x0000012d06250000  size=  844.0 KB  
+    #4  base=0x0000012d09dd0000  size=  236.0 KB  
+    #5  base=0x0000012d0c160000  size=   96.0 KB  
+    #6  base=0x0000012d07d30000  size=   60.0 KB  
+    #7  base=0x00000023c4800000  size=   52.0 KB  
+    #8  base=0x00000023c4a00000  size=   48.0 KB  
+    #9  base=0x0000012d07be0000  size=   40.0 KB  
+    #10  base=0x0000012d07d90000  size=   36.0 KB  
+
+=== Stage: F1B_SWAPCHAIN2 2nd swapchain + clear + present===
+  PrivateUsage: 6.324 MB (delta +0.121 MB)
+  WorkingSet:   15.570 MB
+  PrivateWS:    3.895 MB (delta +0.227 MB)
+  VirtualQuery: MEM_PRIVATE=3.668 MB | MEM_IMAGE=84.137 MB | MEM_MAPPED=7.855 MB
+  Modules:      46
+  Top MEM_PRIVATE committed allocations:
+    #1  base=0x0000012d07bf0000  size= 1020.0 KB  
+    #2  base=0x0000012d06250000  size=  880.0 KB  
+    #3  base=0x0000012d07dd0000  size=  872.0 KB  
+    #4  base=0x0000012d09dd0000  size=  236.0 KB  
+    #5  base=0x0000012d0c160000  size=   96.0 KB  
+    #6  base=0x00000023c4800000  size=   76.0 KB  
+    #7  base=0x0000012d07d30000  size=   60.0 KB  
+    #8  base=0x00000023c4a00000  size=   48.0 KB  
+    #9  base=0x0000012d07be0000  size=   40.0 KB  
+    #10  base=0x0000012d07d90000  size=   36.0 KB  
+
+=== Stage: F2_DECODER WZV_BC1 + first frame presented===
+  PrivateUsage: 10.098 MB (delta +3.773 MB)
+  WorkingSet:   0.598 MB
+  PrivateWS:    0.309 MB (delta -3.586 MB)
+  VirtualQuery: MEM_PRIVATE=7.402 MB | MEM_IMAGE=84.137 MB | MEM_MAPPED=7.855 MB
+  Modules:      46
+  Top MEM_PRIVATE committed allocations:
+    #1  base=0x0000012d07dd0000  size= 4180.0 KB  
+    #2  base=0x0000012d07bf0000  size= 1020.0 KB  
+    #3  base=0x0000012d06250000  size=  880.0 KB  
+    #4  base=0x0000012d0c3c0000  size=  516.0 KB  
+    #5  base=0x0000012d09dd0000  size=  236.0 KB  
+    #6  base=0x0000012d0c160000  size=   96.0 KB  
+    #7  base=0x00000023c4800000  size=   76.0 KB  
+    #8  base=0x0000012d07d30000  size=   60.0 KB  
+    #9  base=0x00000023c4a00000  size=   48.0 KB  
+    #10  base=0x0000012d07be0000  size=   40.0 KB  
+
+=== Stage: F3_PLAYING_10S after 10s playback===
+  PrivateUsage: 8.207 MB (delta -1.891 MB)
+  WorkingSet:   4.520 MB
+  PrivateWS:    2.629 MB (delta +2.320 MB)
+  VirtualQuery: MEM_PRIVATE=5.512 MB | MEM_IMAGE=84.137 MB | MEM_MAPPED=7.855 MB
+  Modules:      46
+  Top MEM_PRIVATE committed allocations:
+    #1  base=0x0000012d07dd0000  size= 1252.0 KB  
+    #2  base=0x0000012d07bf0000  size= 1020.0 KB  
+    #3  base=0x0000012d07dd0000  size=  984.0 KB  
+    #4  base=0x0000012d06250000  size=  880.0 KB  
+    #5  base=0x0000012d0c3c0000  size=  516.0 KB  
+    #6  base=0x0000012d09dd0000  size=  236.0 KB  
+    #7  base=0x0000012d0c160000  size=   96.0 KB  
+    #8  base=0x00000023c4800000  size=   76.0 KB  
+    #9  base=0x0000012d07d30000  size=   60.0 KB  
+    #10  base=0x00000023c4a00000  size=   48.0 KB  
+
+=== Final Module Inventory (46 modules, tier=2, swapchain=per-monitor, mode=clone, decode=WZV_BC1) ===
+  atidxx64.dll                             base=0x00007ffb3cbd0000  image=31908.0 KB  privWS=    40 KB
+  ntdll.dll                                base=0x00007ffb4b150000  image= 2004.0 KB  privWS=    28 KB
+  d3d11.dll                                base=0x00007ffb45010000  image= 2448.0 KB  privWS=    24 KB
+  dxgi.dll                                 base=0x00007ffb474b0000  image=  976.0 KB  privWS=    24 KB
+  wallzero.exe                             base=0x00007ff714a40000  image=  200.0 KB  privWS=    20 KB
+  KERNELBASE.dll                           base=0x00007ffb48cd0000  image= 2852.0 KB  privWS=    20 KB
+  USER32.dll                               base=0x00007ffb4a280000  image= 1668.0 KB  privWS=    16 KB
+  atiuxp64.dll                             base=0x00007ffb3eb10000  image=  228.0 KB  privWS=    12 KB
+  KERNEL32.DLL                             base=0x00007ffb4acf0000  image=  760.0 KB  privWS=     8 KB
+  GDI32.dll                                base=0x00007ffb4a4d0000  image=  172.0 KB  privWS=     8 KB
+  uxtheme.dll                              base=0x00007ffb465f0000  image=  632.0 KB  privWS=     8 KB
+  dwmapi.dll                               base=0x00007ffb469b0000  image=  188.0 KB  privWS=     4 KB
+  win32u.dll                               base=0x00007ffb491b0000  image=  136.0 KB  privWS=     0 KB
+  gdi32full.dll                            base=0x00007ffb48b20000  image= 1068.0 KB  privWS=     0 KB
+  msvcp_win.dll                            base=0x00007ffb48c30000  image=  628.0 KB  privWS=     0 KB
+  ucrtbase.dll                             base=0x00007ffb488b0000  image= 1024.0 KB  privWS=     0 KB
+  ole32.dll                                base=0x00007ffb494b0000  image= 1192.0 KB  privWS=     0 KB
+  RPCRT4.dll                               base=0x00007ffb49280000  image= 1192.0 KB  privWS=     0 KB
+  combase.dll                              base=0x00007ffb49f10000  image= 3412.0 KB  privWS=     0 KB
+  msvcrt.dll                               base=0x00007ffb4adb0000  image=  632.0 KB  privWS=     0 KB
+  WTSAPI32.dll                             base=0x00007ffb44860000  image=   80.0 KB  privWS=     0 KB
+  IMM32.DLL                                base=0x00007ffb4a4a0000  image=  192.0 KB  privWS=     0 KB
+  kernel.appcore.dll                       base=0x00007ffb46ac0000  image=   72.0 KB  privWS=     0 KB
+  bcryptPrimitives.dll                     base=0x00007ffb48a90000  image=  524.0 KB  privWS=     0 KB
+  MSCTF.dll                                base=0x00007ffb4b030000  image= 1108.0 KB  privWS=     0 KB
+  OLEAUT32.dll                             base=0x00007ffb495e0000  image=  820.0 KB  privWS=     0 KB
+  sechost.dll                              base=0x00007ffb4af90000  image=  620.0 KB  privWS=     0 KB
+  aticfx64.dll                             base=0x00007ffb3ebc0000  image= 1772.0 KB  privWS=     0 KB
+  ADVAPI32.dll                             base=0x00007ffb4a980000  image=  688.0 KB  privWS=     0 KB
+  WINMM.dll                                base=0x00007ffb3eb80000  image=  156.0 KB  privWS=     0 KB
+  VERSION.dll                              base=0x00007ffb3ebb0000  image=   40.0 KB  privWS=     0 KB
+  SETUPAPI.dll                             base=0x00007ffb4a500000  image= 4552.0 KB  privWS=     0 KB
+  cfgmgr32.dll                             base=0x00007ffb489b0000  image=  312.0 KB  privWS=     0 KB
+  bcrypt.dll                               base=0x00007ffb48a60000  image=  156.0 KB  privWS=     0 KB
+  SHELL32.dll                              base=0x00007ffb49760000  image= 7420.0 KB  privWS=     0 KB
+  apphelp.dll                              base=0x00007ffb464c0000  image=  576.0 KB  privWS=     0 KB
+  amdihk64.dll                             base=0x00007ffb3c990000  image=  212.0 KB  privWS=     0 KB
+  SHLWAPI.dll                              base=0x00007ffb4aed0000  image=  340.0 KB  privWS=     0 KB
+  dxcore.dll                               base=0x00007ffb3f010000  image=  236.0 KB  privWS=     0 KB
+  windows.storage.dll                      base=0x00007ffb46cc0000  image= 7744.0 KB  privWS=     0 KB
+  Wldp.dll                                 base=0x00007ffb48230000  image=  176.0 KB  privWS=     0 KB
+  SHCORE.dll                               base=0x00007ffb496b0000  image=  692.0 KB  privWS=     0 KB
+  D3DSCache.dll                            base=0x00007ffb3c450000  image=  172.0 KB  privWS=     0 KB
+  USERENV.dll                              base=0x00007ffb487b0000  image=  184.0 KB  privWS=     0 KB
+  twinapi.appcore.dll                      base=0x00007ffb422b0000  image= 2052.0 KB  privWS=     0 KB
+  dcomp.dll                                base=0x00007ffb45840000  image= 1940.0 KB  privWS=     0 KB
+Total per-module image privWS sum: 0.207 MB
