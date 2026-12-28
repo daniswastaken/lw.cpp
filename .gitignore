@@ -1,0 +1,9 @@
+build/
+build_seg/
+assets/
+*.mp4
+*.wzv
+bench_results*.csv
+floor_probe*.txt
+floor_probe*.csv
+scratch/
